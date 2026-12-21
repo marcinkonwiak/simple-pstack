@@ -5,12 +5,12 @@ description: "Use when adding or changing behavior: a new feature, component, en
 
 # Feature
 
-Add these steps to your todo list, copied in verbatim. Mark a step you skip as `skip: <reason>`.
+Adapt these steps to the task. If you skip one that matters to the result, say which one and why in your reply.
 
 **You own the design. Plan, review, verify.**
 
 1. Run the **how** skill over the affected subsystem.
-2. Design before implementing. Sketch types, function signatures, class shapes, and module boundaries with `not implemented` bodies and pseudocode. Synthesize across multiple model perspectives, then fill in code against the chosen sketch. If implementation proves the sketch wrong, throw it out and redesign. Build a real mental model of every system the new code touches.
+2. Design before implementing. Sketch types, function signatures, class shapes, and module boundaries with `not implemented` bodies and pseudocode. When the right shape is not obvious, compare sketches per **principle-exhaust-the-design-space**. Then fill in code against the chosen sketch. If implementation proves the sketch wrong, throw it out and redesign. Build a real mental model of every system the new code touches.
 3. Screen the design with the **playbook-design-red-flags** skill before continuing.
 4. Implement against the sketch. Make surgical edits, and re-ground against the source for upstream-derived files. Port shared-primitive improvements to all consumers and verify each. Commit liberally.
 5. Verify on the matching surface. "Inconclusive" or wrong-surface is not a pass. Flag it.

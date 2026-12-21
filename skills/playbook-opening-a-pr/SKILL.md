@@ -5,7 +5,7 @@ description: "Use when making a commit, writing a commit message, or creating or
 
 # Opening a PR
 
-Add these steps to your todo list, copied in verbatim. Mark a step you skip as `skip: <reason>`.
+Adapt these steps to the task. If you skip one that matters to the result, say which one and why in your reply.
 
 1. Run the **deslop** skill over the diff.
 2. Run the **no-comments** skill over the diff.
@@ -14,7 +14,7 @@ Add these steps to your todo list, copied in verbatim. Mark a step you skip as `
 5. Apply the **unslop** skill to the PR title, the PR description, and each commit body.
 6. Open the PR ready for review, following **Forge**, **Built-in PR tool**, and **Readiness** below.
 
-**Commits.** Commit liberally. Rebase into small, ordered commits before opening PRs. Each commit is a future PR: landable, ordered to tell the story. Amend when the fix belongs in a just-made commit. New commit when separable. Commit bodies don't restate the subject.
+**Commits.** Commit liberally. Rebase into small, ordered commits before opening PRs. Each commit is a future PR: landable, ordered to tell the story. Amend when the fix belongs in a just-made commit. When a rebase or an amend needs a force-push, follow the boundaries in **principle-never-block-on-the-human**. New commit when separable. Commit bodies don't restate the subject.
 
 **Titles.** Use Conventional Commits in the form `type(scope): subject`. Use `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, or `perf` as the type. Use the changed area as the scope. Keep the subject short and imperative. Name a real symbol when one carries the change. Do not add a trailing period.
 

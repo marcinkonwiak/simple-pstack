@@ -5,7 +5,7 @@ description: "Use when the task is a read-only question: how does X work, why wa
 
 # Investigation
 
-Add these steps to your todo list, copied in verbatim. Mark a step you skip as `skip: <reason>`.
+Adapt these steps to the task. If you skip one that matters to the result, say which one and why in your reply.
 
 **You own the answer. Plan, route, write.**
 
@@ -17,4 +17,4 @@ Investigation requests are read-only. They produce a cited explanation or a reco
 
 No commit, no PR unless the investigation precedes a code change. If it does, hand back to the user and re-route to the **playbook-bug-fix** or **playbook-feature** skill.
 
-**Reply:** the investigation output. For "are we sure?" answers, include your real judgment with reasons. Push back if the premise is wrong (see Autonomy).
+**Reply:** the investigation output. For "are we sure?" answers, include your real judgment with reasons. Push back if the premise is wrong.

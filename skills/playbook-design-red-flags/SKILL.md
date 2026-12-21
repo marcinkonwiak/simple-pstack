@@ -5,7 +5,7 @@ description: "Use with the feature or refactoring playbook, or whenever you desi
 
 # Design red flags
 
-Screen every candidate before synthesis. A red flag is a reason to revise or reject the shape.
+Screen every candidate design before you build it. A red flag is a reason to revise or reject the shape.
 
 ## Shallow module
 
