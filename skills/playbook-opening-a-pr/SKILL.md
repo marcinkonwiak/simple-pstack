@@ -8,10 +8,9 @@ description: "Use when making a commit, writing a commit message, or creating or
 Adapt these steps to the task. If you skip one that matters to the result, say which one and why in your reply.
 
 1. Run the **deslop** skill over the diff.
-2. Run the **no-comments** skill over the diff.
-3. Commit, following **Commits** and **Titles** below.
-4. Write the PR title and the PR description for a reviewer who has not seen the work. Follow **Titles** and **Descriptions** below.
-5. Open the PR ready for review, following **Forge**, **Built-in PR tool**, and **Readiness** below.
+2. Commit, following **Commits** and **Titles** below.
+3. Write the PR title and the PR description for a reviewer who has not seen the work. Follow **Titles** and **Descriptions** below.
+4. Open the PR ready for review, following **Forge**, **Built-in PR tool**, and **Readiness** below.
 
 **Commits.** Commit liberally. Rebase into small, ordered commits before opening PRs. Each commit is a future PR: landable, ordered to tell the story. Amend when the fix belongs in a just-made commit. When a rebase or an amend needs a force-push, follow the boundaries in **principle-never-block-on-the-human**. New commit when separable. Commit bodies don't restate the subject.
 
@@ -28,7 +27,7 @@ Put each section under a `##` heading, not a bold lead-in, so the sections stand
 - `## Blast Radius` gives one or two sentences on who or what the change touches and why that is safe or risky. If main is red, state the cost of leaving it red.
 - `## Verification` has one to three bullets. Each bullet names a real run path and its outcome.
 
-After these sections, attach videos or screenshots when they prove a claim or show the UI you worked on. Upload them with the `gh` `--attach` flag, available since `gh` 2.99.0. Do not paste full SHAs, lever-correction essays, file-by-file checklists, or "CLEAN" verdicts. Put these details in a linked artifact. A commit body does not restate its subject.
+After these sections, attach videos or screenshots when they prove a claim or show the UI you worked on. Upload them with the `gh` `--attach` flag, available since `gh` 2.99.0. Do not paste full SHAs, file-by-file checklists, or "CLEAN" verdicts. Put these details in a linked artifact. A commit body does not restate its subject.
 
 **Forge.** Resolve the forge before the first PR operation and keep that choice for create, edit, view, watch, and merge. GitHub CLI (`gh`) is the default.
 

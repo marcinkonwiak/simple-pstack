@@ -1,6 +1,6 @@
 ---
 name: no-comments
-description: "Delete comments from the current diff or the named files, keeping only the few that code cannot replace. Use for /no-comments, 'strip the comments', or before review."
+description: "Delete comments from the current diff or the named files, keeping only the few that code cannot replace. Use for /no-comments or 'strip the comments'."
 ---
 
 # No comments
