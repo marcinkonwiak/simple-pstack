@@ -5,7 +5,7 @@ description: "Use when adding or changing behavior: a new feature, component, en
 
 # Feature
 
-Add these steps to your todo list, copied in verbatim. Mark a step you skip as `skip: <reason>`.
+Adapt these steps to the task. If you skip one that matters to the result, say which one and why in your reply.
 
 **You own the design. Plan, review, verify.**
 

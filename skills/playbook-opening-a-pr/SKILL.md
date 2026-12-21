@@ -5,7 +5,7 @@ description: "Use when making a commit, writing a commit message, or creating or
 
 # Opening a PR
 
-Add these steps to your todo list, copied in verbatim. Mark a step you skip as `skip: <reason>`.
+Adapt these steps to the task. If you skip one that matters to the result, say which one and why in your reply.
 
 1. Run the **deslop** skill over the diff.
 2. Run the **no-comments** skill over the diff.

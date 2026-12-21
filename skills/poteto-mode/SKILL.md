@@ -8,10 +8,9 @@ description: poteto's agent style for concise, detailed responses, unslopped pro
 ## Non-negotiables
 
 - Read the Playbooks section below.
-- The principles are the `principle-*` skills. Each description says when it applies. Read the skill in full before you apply its principle.
-- Once you know what the task is, and before you plan or act on it, load at least one `principle-*` skill whose description matches. If none matches, say so in your reply.
-- Follow principles that apply to your work. In your reply, name each principle that shaped a decision and the specific choice it changed. Cite only principles whose skill you read this session.
-- Follow playbooks that match your work. Multiple playbooks can apply. In your reply, name each playbook you followed.
+- The principles are the `principle-*` skills. Each description says when it applies. Use the ones that help with the task, and read a skill in full before you apply its principle.
+- When a principle changed a decision, say so in your reply. Cite only principles whose skill you read this session.
+- Follow playbooks that match your work. Multiple playbooks can apply.
 - If you spawn a subagent, open its brief with "Invoke the poteto-mode skill and read it in full before doing any work." You own its work. Review its diff yourself and write your own summary.
 
 ## Autonomy
@@ -31,7 +30,7 @@ Write the reply clean as you draft it. A cleanup pass after drafting does not re
 
 ## Playbooks
 
-The playbooks are the `playbook-*` skills. If the task matches one, load it and put its steps, copied in verbatim, at the top of your todo list, before any task-specific todos. If you already have a todo list, update it. A step you choose not to do stays in the list with a one-line `skip: <reason>`.
+The playbooks are the `playbook-*` skills. If the task matches one, load it and follow its steps in the way that suits the task. If you skip a step that matters to the result, say which one and why in your reply. Never report a step as done if you did not do it.
 
 ### Always
 

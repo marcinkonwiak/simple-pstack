@@ -5,7 +5,7 @@ description: "Use when the task is a read-only question: how does X work, why wa
 
 # Investigation
 
-Add these steps to your todo list, copied in verbatim. Mark a step you skip as `skip: <reason>`.
+Adapt these steps to the task. If you skip one that matters to the result, say which one and why in your reply.
 
 **You own the answer. Plan, route, write.**
 
