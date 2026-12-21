@@ -10,15 +10,14 @@ Adapt these steps to the task. If you skip one that matters to the result, say w
 1. Run the **deslop** skill over the diff.
 2. Run the **no-comments** skill over the diff.
 3. Commit, following **Commits** and **Titles** below.
-4. Write the PR title, the PR description, and each commit body in technical language, per ASD-STE100. Use one word for each action, keep articles, and avoid `-ing` when a plain verb works. Follow **Titles** and **Descriptions** below.
-5. Apply the **unslop** skill to the PR title, the PR description, and each commit body.
-6. Open the PR ready for review, following **Forge**, **Built-in PR tool**, and **Readiness** below.
+4. Write the PR title and the PR description for a reviewer who has not seen the work. Follow **Titles** and **Descriptions** below.
+5. Open the PR ready for review, following **Forge**, **Built-in PR tool**, and **Readiness** below.
 
 **Commits.** Commit liberally. Rebase into small, ordered commits before opening PRs. Each commit is a future PR: landable, ordered to tell the story. Amend when the fix belongs in a just-made commit. When a rebase or an amend needs a force-push, follow the boundaries in **principle-never-block-on-the-human**. New commit when separable. Commit bodies don't restate the subject.
 
 **Titles.** Use Conventional Commits in the form `type(scope): subject`. Use `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, or `perf` as the type. Use the changed area as the scope. Keep the subject short and imperative. Name a real symbol when one carries the change. Do not add a trailing period.
 
-**Descriptions.** The PR body is a briefing, not the lab notebook. A reviewer who has the diff should learn why the change exists, what it leaves out, what it could break, and how you proved it works, in under a minute. Write short, simple sentences with few identifiers. Do not write walls of text. The squash commit body is the PR body. If the body would make the squash commit longer than about 40 lines, cut the body.
+**Descriptions.** The PR body is a briefing, not the lab notebook. A reviewer who has the diff should learn why the change exists, what it leaves out, what it could break, and how you proved it works, in under a minute. Do not write walls of text. The squash commit body is the PR body. If the body would make the squash commit longer than about 40 lines, cut the body.
 
 Put each section under a `##` heading, not a bold lead-in, so the sections stand apart. Use these sections in order. Drop a section when it has nothing to say.
 

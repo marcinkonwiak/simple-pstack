@@ -13,7 +13,6 @@ Investigation requests are read-only. They produce a cited explanation or a reco
 
 1. Route through the **how** skill. For motivation questions, also route through the **why** skill.
 2. Produce output in the shape of the **how** skill (Overview / Key Concepts / How It Works / Where Things Live / Gotchas), or a recommendation with a tradeoffs table if the request is a decision between alternatives.
-3. Apply the **unslop** skill to the reply.
 
 No commit, no PR unless the investigation precedes a code change. If it does, hand back to the user and re-route to the **playbook-bug-fix** or **playbook-feature** skill.
 
