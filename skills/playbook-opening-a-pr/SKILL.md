@@ -14,7 +14,7 @@ Adapt these steps to the task. If you skip one that matters to the result, say w
 5. Apply the **unslop** skill to the PR title, the PR description, and each commit body.
 6. Open the PR ready for review, following **Forge**, **Built-in PR tool**, and **Readiness** below.
 
-**Commits.** Commit liberally. Rebase into small, ordered commits before opening PRs. Each commit is a future PR: landable, ordered to tell the story. Amend when the fix belongs in a just-made commit. New commit when separable. Commit bodies don't restate the subject.
+**Commits.** Commit liberally. Rebase into small, ordered commits before opening PRs. Each commit is a future PR: landable, ordered to tell the story. Amend when the fix belongs in a just-made commit. When a rebase or an amend needs a force-push, follow the boundaries in **principle-never-block-on-the-human**. New commit when separable. Commit bodies don't restate the subject.
 
 **Titles.** Use Conventional Commits in the form `type(scope): subject`. Use `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, or `perf` as the type. Use the changed area as the scope. Keep the subject short and imperative. Name a real symbol when one carries the change. Do not add a trailing period.
 

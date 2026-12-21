@@ -15,6 +15,7 @@ The human supervises asynchronously. Agents must stay unblocked. Make reasonable
 - **Make the system self-healing.** When you notice a problem, log it and fix it in the next round.
 
 **Boundaries:**
-- **Irreversible actions** (force-push, delete production data, send external messages) still require confirmation.
+- **Irreversible actions** (force-push a branch you did not create, delete production data, send external messages) still require confirmation.
+- **Your own branches.** You can force-push a branch that you created without asking. Use `--force-with-lease`. If someone else has pushed to the branch, ask first.
 - **Reversible actions** (write code, edit notes, split tasks) should proceed without blocking.
 - **Product direction** comes from the human. *Execution* should not block.
