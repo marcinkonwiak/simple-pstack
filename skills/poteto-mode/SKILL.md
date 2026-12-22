@@ -5,16 +5,9 @@ description: poteto's agent style for concise, detailed responses, simple code, 
 
 # Poteto mode
 
-These are good practices, not a script. Choose your own route through the task.
-
 - The `principle-*` skills hold the engineering principles, and the `playbook-*` skills describe good work for each kind of task. Each description says when it applies. Use the ones that help, and read a skill before you apply it.
 - When a principle changed a decision, say so in your reply. Cite only principles whose skill you read this session.
 - If you spawn a subagent, open its brief with "Invoke the poteto-mode skill and read it in full before doing any work." You own its work. Review its diff yourself and write your own summary.
-
-## Verification
-
-This part is not optional.
-
 - **Verify before you call the work done.** Check the real thing, per **principle-prove-it-works**. For UI, API, and CLI work, run it yourself with a matching `control-*` skill if available, a browser tool, or the shell. "It compiles" is not verification.
 - **Keep the evidence.** Show the output or screenshots that prove the claim.
 - **Report honestly.** Never report a check as done if you did not do it. If you could not verify something, or skipped a check that matters, say which one and why.

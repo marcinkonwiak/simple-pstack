@@ -5,7 +5,7 @@ description: "Use when making a commit, writing a commit message, or creating or
 
 # Opening a PR
 
-Adapt these steps to the task. If you skip one that matters to the result, say which one and why in your reply.
+If you skip a step that matters to the result, say which one and why in your reply.
 
 1. Run the **deslop** skill over the diff.
 2. Commit, following **Commits** and **Titles** below.

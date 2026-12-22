@@ -5,8 +5,6 @@ description: "Use when adding or changing behavior: a new feature, component, en
 
 # Feature
 
-Good feature work has these qualities. How you get there depends on the task.
-
 - **You understand the code you touch.** Know how the affected subsystem works and who depends on it before you change it.
 - **The design comes before the code.** For anything beyond a small change, settle the types, signatures, and module boundaries first, and check them against **playbook-design-red-flags**. When the right shape is not obvious, compare options per **principle-exhaust-the-design-space**. If the implementation proves the design wrong, redesign instead of patching around it.
 - **The change is surgical.** An improvement to a shared primitive reaches every consumer.
