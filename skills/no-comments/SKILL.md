@@ -17,6 +17,9 @@ Only these survive.
 
 - Legal or license headers.
 - Non-obvious behavior forced by an external dependency, platform, vendor, or protocol we cannot reshape.
+- Locks and races: an order, lock, or check that another request, thread, or retry relies on.
+- Security: code that looks removable, but removing it opens a hole.
+- Another non-obvious constraint that the code cannot show and a reader could break without the comment.
 - `// prettier-ignore`, and lint suppressions whose rule is faulty, pedantic, or style-only.
 - Doc comments that define a public API contract.
 - Issue or RFC links that explain a constraint code cannot express.
