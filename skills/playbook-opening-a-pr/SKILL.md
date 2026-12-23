@@ -7,7 +7,7 @@ description: "Use when making a commit, writing a commit message, or creating or
 
 If you skip a step that matters to the result, say which one and why in your reply.
 
-1. Run the **deslop** skill over the diff.
+1. Run the **deslop** and **no-comments** skills over the diff.
 2. Commit, following **Commits** and **Titles** below.
 3. Write the PR title and the PR description for a reviewer who has not seen the work. Follow **Titles** and **Descriptions** below.
 4. Open the PR ready for review, following **Forge**, **Built-in PR tool**, and **Readiness** below.
